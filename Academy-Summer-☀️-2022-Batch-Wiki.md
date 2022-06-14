@@ -7,7 +7,7 @@ Meet us and check our progress in the section below ⬇️ . You can also find u
 Meet the academys
 Here is a little description of us and our progress during our Academy Program. We are a big team so.. Let's go path by path!
 
-Backend path
+### Backend path <br>
 The first path is formed by Pablo and Manuel.
 You can check their progress here: [Backend path progress]()
 
@@ -15,7 +15,7 @@ You can check their progress here: [Backend path progress]()
 <img width="147" alt="image" src="https://user-images.githubusercontent.com/60443299/173520498-2a36c791-8d4b-4f5d-b199-f184a5b0ec30.png">
 
 
-Platform path
+### Platform path <br>
 Martin and Itziar form the base of the path.
 You can check their progress here: [Platform path progress]()
 
@@ -23,7 +23,7 @@ You can check their progress here: [Platform path progress]()
 <img width="145" alt="image" src="https://user-images.githubusercontent.com/60443299/173519510-c8cfa0a2-aef7-4e17-9d8a-f0afdc36ef9b.png">
 
 
-Marketing path
+### Marketing path <br>
 Last but not least... Alberto by himself.
 
 <img width="146" alt="image" src="https://user-images.githubusercontent.com/60443299/173519573-ee12c002-22c4-40dc-9ac2-56713e1c71e6.png">
