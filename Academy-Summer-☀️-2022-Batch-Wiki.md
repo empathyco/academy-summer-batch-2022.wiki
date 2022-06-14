@@ -12,7 +12,7 @@ The first path is formed by Pablo and Manuel.
 You can check their progress here: [Backend path progress]()
 
 <img width="146" alt="image" src="https://user-images.githubusercontent.com/60443299/173519187-cbe82ab7-6f5e-4acc-9b0b-5ebaaeae7bdc.png">
-<img width="143" alt="image" src="https://user-images.githubusercontent.com/60443299/173519348-b1c34af7-6d3d-472d-af75-c5df6c4e2c45.png">
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/60443299/173519739-3a865075-f635-4714-b503-d178229d36d5.png">
 
 
 Platform path
