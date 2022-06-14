@@ -1,7 +1,7 @@
 Welcome to the Academy Summer ☀️ 2022 Batch wiki!
 
 In this wiki, a description of all the Academy weekly experiences will be posted in case you are interested in keeping up with us 😄
-In case you don't know us yet, we are 8 students who are just taking off 🚀 our professional careers.
+In case you don't know us yet, we are 5 students who are just taking off 🚀 our professional careers.
 Meet us and check our progress in the section below ⬇️ . You can also find us roaming the office 🏠 in Gijón from time to time so be welcome to come talk to us, we never reject a coffee ☕ invitation.
 
 Meet the academys
