@@ -1,4 +1,4 @@
-Welcome to the Academy Summer ☀️ 2022 Batch wiki!
+# Welcome to the Academy Summer ☀️ 2022 Batch wiki!
 
 In this wiki, a description of all the Academy weekly experiences will be posted in case you are interested in keeping up with us 😄
 In case you don't know us yet, we are 5 students who are just taking off 🚀 our professional careers.
